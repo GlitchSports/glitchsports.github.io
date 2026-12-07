@@ -20,7 +20,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective 27 October 2026</p>
+    <p class="muted">Effective 7 December 2026</p>
 
     <p>This policy explains what the Glitch Sports iPhone game ("the game", "we", "us") collects, why, who else
     receives it, and how you can delete it. The game is made by <strong>Glitch Sports</strong>, a sole proprietorship registered in British Columbia, Canada.</p>
@@ -60,7 +60,7 @@
     <p>A compact log of what happens in the game, for example: a session started or ended (and how long it lasted),
     a game or run finished (mode, score, makes, perfects, distance, zone reached), an item unlocked and how, a secret
     found, a level or boss fight in a hidden mode finished, a daily reward or challenge claimed, an ad watched (type and
-    where in the game), a gift claimed, a purchase made (which product). Events are queued on your phone and sent in
+    where in the game), a gift claimed, a purchase made (which product, and Apple's transaction id so each purchase is counted once). Events are queued on your phone and sent in
     batches, and wait while Low Data Mode is on. <em>Purpose: understanding how the game is played so we can balance
     and improve it, and to send in-game gifts to groups of players (for example, "players stuck on a level").</em></p>
 
@@ -69,7 +69,7 @@
     <ul>
       <li><strong>Crash and hang reports</strong> from Apple's MetricKit: the type of problem, a short technical
         description, the top lines of the crash trace (memory offsets inside the app), the app version, iOS version
-        and device model.</li>
+        and device model. Each report we keep is at most about 16 KB.</li>
       <li><strong>Daily performance metrics</strong> from MetricKit: launch and resume time, hang time, time in the
         foreground, peak memory and the number of unexpected exits.</li>
       <li><strong>Error logs</strong> for things that went wrong without a crash (for example a failed download), with
@@ -124,7 +124,7 @@
 
     <h3>What we don't collect</h3>
     <p>We don't collect your name, email address, phone number, contacts, photos, precise location or your device's
-    advertising identifier. We don't sell personal data.</p>
+    advertising identifier. We don't sell personal data. </p>
 
     <h2>3. Ads (Google AdMob)</h2>
     <p>The game is free and shows ads from <strong>Google AdMob</strong>: optional rewarded videos you choose to
@@ -152,14 +152,17 @@
 
     <h2>4. Who else receives data</h2>
     <ul>
-      <li><strong>Supabase</strong> hosts our server and database (anonymous player id, cloud save, events,
-        diagnostics, problem reports, purchase records). Supabase processes this data on our behalf. As part of
-        handling network requests its infrastructure may log your IP address; we don't store IP addresses in our
-        database.</li>
+      <li><strong>Our hosting provider</strong> runs our server and database (anonymous player id, cloud save, events,
+        diagnostics, problem reports, purchase records) and processes this data on our behalf. Its sign-in
+        (authentication) service records the IP address of each sign-in in its session and security logs, and its
+        infrastructure may log the IP address of network requests; these logs are kept for a limited time for
+        security and abuse prevention. We don't use IP addresses to track you or to build a profile of you, and
+        we don't add them to your player data. "Delete my data" removes your sign-in sessions along with your player
+        id. </li>
       <li><strong>Google (AdMob)</strong> receives the ad data described in section 3.</li>
       <li><strong>Apple</strong> processes payments, Game Center and Sign in with Apple under its own privacy policy,
         and provides the crash reports and metrics (MetricKit) the game forwards to us.</li>
-      <li><strong>Resend</strong> delivers a daily alert email to us containing only totals (for example the number of
+      <li><strong>An email delivery service</strong> delivers a daily alert email to us containing only totals (for example the number of
         crashes and players affected and error types), never player ids or messages.</li>
     </ul>
     <p>We may also disclose data if required by law, or to protect the game and its players from fraud or abuse.</p>
@@ -182,14 +185,14 @@
       <li>Your purchases stay with your Apple ID: use Restore purchases to get them back.</li>
       <li>Game Center scores and achievements are Apple's; manage them in the iOS Settings app (Game Center).</li>
       <li>If you can't use the button (for example you deleted the game), email us at
-        <a href="mailto:glitch.sports.info@gmail.com">glitch.sports.info@gmail.com</a>. Because we don't know who you are, please include a
+        <a href="mailto:info.glitch.sports@gmail.com">info.glitch.sports@gmail.com</a>. Because we don't know who you are, please include a
         "Report a problem" reference code or your Game Center nickname so we can find the right player.</li>
     </ul>
 
     <h2>7. Your rights</h2>
     <p>Depending on where you live (for example the EEA, UK or California) you may have the right to access, correct,
     delete or export your data, to object to or restrict some uses, and to withdraw consent. Use "Delete my data" or
-    email <a href="mailto:glitch.sports.info@gmail.com">glitch.sports.info@gmail.com</a> (see section 6 on identifying your player). You can also
+    email <a href="mailto:info.glitch.sports@gmail.com">info.glitch.sports@gmail.com</a> (see section 6 on identifying your player). You can also
     complain to your local data protection authority.</p>
     <p>Where the GDPR applies, we rely on: <strong>performance of our agreement with you</strong> to run the game
     and cloud save; our <strong>legitimate interests</strong> in improving the game, fixing bugs and preventing fraud
@@ -197,7 +200,8 @@
     Google's consent message).</p>
     <p>We are based in British Columbia, Canada. Canadian players are covered by Canada's privacy laws (PIPEDA, and
     British Columbia's PIPA); you can ask us what we hold about you, ask us to correct or delete it, and complain to the
-    Office of the Privacy Commissioner of Canada or the Information and Privacy Commissioner for British Columbia.</p>
+    Office of the Privacy Commissioner of Canada or the Information and Privacy Commissioner for British Columbia.
+    </p>
 
     <h2>8. Children</h2>
     <p>Glitch Sports is rated 4+ on the App Store and is meant for a general audience. It is not directed at children
@@ -206,7 +210,7 @@
     and think your child has sent us information, use "Delete my data" on their device or email us and we'll delete it.</p>
 
     <h2>9. Where data is processed</h2>
-    <p>Our server is hosted by Supabase in <strong>the United States (AWS us-east-1, North Virginia)</strong>, so
+    <p>Our server is hosted in <strong>the United States (North Virginia)</strong>, so
     data from players in Canada and elsewhere is stored there and may be accessible to U.S. authorities under U.S. law.
     Google and Apple process data in many countries. When data moves outside your country, we rely on our providers'
     safeguards, such as the European Commission's Standard Contractual Clauses.</p>
@@ -221,8 +225,11 @@
     (for example collecting a new kind of data), we'll also tell you in the game or in the App Store release notes.</p>
 
     <h2>12. Contact</h2>
-    <p>Glitch Sports<br>
-    Email: <a href="mailto:glitch.sports.info@gmail.com">glitch.sports.info@gmail.com</a></p>
+    <p>Glitch Sports is run by Kousha Razavi, who is responsible for your data under this policy.<br>
+    Glitch Sports (Kousha Razavi)<br>
+    414-423 6th Street, West Vancouver, BC V7T 1A4, Canada<br>
+    Email: <a href="mailto:info.glitch.sports@gmail.com">info.glitch.sports@gmail.com</a></p>
+    
   </main>
 
   <footer>
