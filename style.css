@@ -175,3 +175,6 @@ footer {
   color: var(--muted);
 }
 footer a { color: var(--ink); margin-right: 14px; }
+
+/* Page titles: the game's red / cyan glitch split (same colours as glitchsports.ca). */
+.split { text-shadow: 3px 0 0 #f03, -3px 0 0 #0cf; }
